@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"fdea1860c5c5ae3a","type":"text","text":"2月26日：deepseek准备发布新的模型，国外模型大厂指责deepseek做数据攻击。指控方：美国 AI 公司 Anthropic（Claude 模型开发者）。被指控方：三家中国 AI 初创公司，深度求索（DeepSeek）、月之暗面（Moonshot AI）、稀宇科技（MiniMax）。Anthropic 称这些公司通过大规模手段提取和利用 Claude AI的能力数据。（二）所谓的数据提取方式：大规模“蒸馏攻击（distillation attack）”Anthropic 指出，这些公司分别构建了约 24000个虚假账户，通过这些账户向 Claude发出总计超过 1600 万次对话请求，用以收集 Claude 输出的内容，然后把这些回答用来训练自己公司的AI模型。","x":-1500,"y":-1540,"width":820,"height":180,"color":"2"},
+		{"id":"ff438caced1b79ac","type":"text","text":"3月1日，以色列和美国对伊朗发动了攻击，斩首了伊朗的宗教领导人，伊朗进行了反击，战争开始。","x":-1500,"y":-1340,"width":600,"height":60},
+		{"id":"185942adec788f9a","x":-1155,"y":-1240,"width":535,"height":60,"type":"text","text":"3月2日，星期一，受战争影响，科技股票大跌，战争股票大涨"}
+	],
+	"edges":[
+		{"id":"a821e5709cc4fc30","fromNode":"ff438caced1b79ac","fromSide":"bottom","toNode":"185942adec788f9a","toSide":"left"}
+	]
+}
