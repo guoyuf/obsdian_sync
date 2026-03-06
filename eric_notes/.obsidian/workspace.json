@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "3b68e48f1456cd4e",
+        "id": "c4ce8c476edb42a7",
         "type": "tabs",
         "children": [
           {
-            "id": "341741fc24adefe3",
+            "id": "51529f89f94e3407",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "canvas",
               "state": {
-                "aFile": "eric_notes/.obsidian/plugins/obsidian-git/data.json",
-                "bFile": "eric_notes/.obsidian/plugins/obsidian-git/data.json",
-                "aRef": ""
+                "file": "2026新闻记录.canvas",
+                "viewState": {
+                  "x": -1060,
+                  "y": -1360,
+                  "zoom": -0.4594316186372974
+                }
               },
-              "icon": "diff",
-              "title": "Diff: data.json  (Working Tree)"
+              "icon": "lucide-layout-dashboard",
+              "title": "2026新闻记录"
             }
           }
         ]
@@ -71,21 +74,10 @@
               "type": "bookmarks",
               "state": {},
               "icon": "lucide-bookmark",
-              "title": "Bookmarks"
-            }
-          },
-          {
-            "id": "722bf816b57746c0",
-            "type": "leaf",
-            "state": {
-              "type": "notebook-navigator",
-              "state": {},
-              "icon": "notebook-navigator",
-              "title": "笔记本导航器"
+              "title": "书签"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -207,10 +199,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "341741fc24adefe3",
+  "active": "51529f89f94e3407",
   "lastOpenFiles": [
-    "2026新闻记录.canvas",
     "SAR Indicator.md",
+    "2026新闻记录.canvas",
     "Excalidraw/Drawing 2026-03-06 08.54.47.excalidraw.md",
     "Excalidraw",
     "未命名.md",
