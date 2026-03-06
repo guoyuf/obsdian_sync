@@ -11,17 +11,14 @@
             "id": "341741fc24adefe3",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "split-diff-view",
               "state": {
-                "file": "2026新闻记录.canvas",
-                "viewState": {
-                  "x": -1060,
-                  "y": -1360,
-                  "zoom": -0.4594316186372974
-                }
+                "aFile": "eric_notes/.obsidian/plugins/obsidian-git/data.json",
+                "bFile": "eric_notes/.obsidian/plugins/obsidian-git/data.json",
+                "aRef": ""
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "2026新闻记录"
+              "icon": "diff",
+              "title": "Diff: data.json  (Working Tree)"
             }
           }
         ]
